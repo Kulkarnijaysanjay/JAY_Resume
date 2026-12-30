@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Jay Kulkarni is a cybersecurity professional specialising in penetration testing, vulnerability assessment, network security and ethical hacking.">
+  <meta name="author" content="Jay Kulkarni">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#050911">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="Jay Kulkarni | Cybersecurity Engineer &amp; Penetration Tester">
+  <meta property="og:description" content="Jay Kulkarni is a cybersecurity professional specialising in penetration testing, vulnerability assessment, network security and ethical hacking.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Jay Kulkarni | Cybersecurity Engineer &amp; Penetration Tester">
+  <meta name="twitter:description" content="Jay Kulkarni is a cybersecurity professional specialising in penetration testing, vulnerability assessment, network security and ethical hacking.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>Jay Kulkarni | Cybersecurity Engineer &amp; Penetration Tester</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Animated Cybersecurity Preloader (activated cleanly by script.js, skipped for no-JS / reduced motion) -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-brand">
+        <span class="brand-glyph">&gt;_</span>
+        <span>jay<span class="accent">.kulkarni</span></span>
+      </div>
+      <p class="preloader-status">initializing secure session...</p>
+      <div class="preloader-track"><span class="preloader-bar"></span></div>
+    </div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+  <canvas id="rain" aria-hidden="true"></canvas>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Jay Kulkarni Home">
+        <span class="brand-glyph" aria-hidden="true">&gt;_</span>
+        <span class="brand-text">jay<span class="accent">.kulkarni</span></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#activities">Activities</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-identity">
+            <!-- Profile Avatar Slot: replace .avatar-monogram with <img class="avatar-img" src="profile.jpg" alt="Jay Kulkarni"> when you add your portrait -->
+            <div class="avatar-frame" aria-label="Jay Kulkarni profile emblem">
+              <div class="avatar-ring" aria-hidden="true"></div>
+              <div class="avatar-core">
+                <span class="avatar-monogram" aria-hidden="true">JK</span>
+              </div>
+              <span class="avatar-shield" aria-hidden="true" title="Cybersecurity Engineer">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"/></svg>
+              </span>
+            </div>
+
+            <div class="hero-id-text">
+              <span class="hero-name">JAY KULKARNI</span>
+              <div class="status-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>Available for Cybersecurity Opportunities</span>
+              </div>
+            </div>
+          </div>
+
+          <h1 class="hero-title">
+            Securing Digital Worlds. <span class="gradient-text">Finding Vulnerabilities.</span> Building Trust.
+          </h1>
+          <p class="hero-role">Cybersecurity Engineer | Ethical Hacker | Penetration Tester</p>
+
+          <p class="hero-summary">
+            Final-year B.Tech Computer Engineering student specialising in cybersecurity, with hands-on
+            penetration testing and vulnerability assessment experience from remote internships at
+            INLIGHNX Global and Elevate Labs, plus security projects spanning an AI-based honeypot,
+            community network defense, and web exploitation labs.
+          </p>
+
+          <div class="hero-meta">
+            <span class="meta-chip">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Dhule, Maharashtra, India
+            </span>
+            <span class="meta-chip">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              NMIMS MPSTME, Shirpur &bull; 2028
+            </span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              Explore My Work
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="resume.html" download="Jay-Kulkarni-Resume.html">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Resume
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social links">
+            <a class="social-link" href="https://github.com/kulkarnijay114-del" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.13-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a class="social-link" href="https://www.linkedin.com/in/jay-kulkarni" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Terminal Card (Animated Intro + Preserved CLI & ROE Toggles) -->
+        <aside class="terminal-card glass" aria-label="Interactive security terminal">
+          <div class="terminal-bar">
+            <div class="terminal-dots" aria-hidden="true">
+              <span class="dot-red"></span>
+              <span class="dot-amber"></span>
+              <span class="dot-green"></span>
+            </div>
+            <span class="terminal-title">jay@security: ~</span>
+            <button class="terminal-action" id="replayBoot" type="button" title="Replay terminal intro">Replay</button>
+          </div>
+          <div class="terminal-body">
+            <div id="boot" class="boot-log" aria-live="off"></div>
+            <span class="cursor" aria-hidden="true"></span>
+            <noscript>
+              <pre class="boot-fallback">$ whoami
+jay-kulkarni
+
+$ role
+Cybersecurity Engineer
+
+$ interests
+Penetration Testing
+Network Security
+Digital Forensics
+Threat Detection
+
+$ status
+Available for Cybersecurity Opportunities</pre>
+            </noscript>
+
+            <div class="roe-box">
+              <p class="roe-label">Rules of engagement <span class="muted">(click to declassify)</span></p>
+              <div class="roe-buttons">
+                <button class="redact" type="button" aria-pressed="false">authorized scope only</button>
+                <button class="redact" type="button" aria-pressed="false">responsible disclosure</button>
+                <button class="redact" type="button" aria-pressed="false">do no harm</button>
+              </div>
+            </div>
+
+            <div class="cli-output" id="cliOutput" aria-live="polite"></div>
+            <form class="cli-form" id="cliForm" autocomplete="off">
+              <label class="cli-prompt" for="cliInput">jay@sec:~$</label>
+              <input id="cliInput" type="text" placeholder="type 'help' (whoami, exp, skills, certs...)" aria-label="Terminal command input" spellcheck="false">
+            </form>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Factual Highlights Strip (strictly derived from supplied profile) -->
+      <div class="container">
+        <div class="highlights-grid reveal">
+          <div class="highlight-card glass">
+            <span class="highlight-value">2</span>
+            <span class="highlight-label">Remote Internships</span>
+            <span class="highlight-sub">Elevate Labs &amp; INLIGHNX Global</span>
+          </div>
+          <div class="highlight-card glass">
+            <span class="highlight-value">2</span>
+            <span class="highlight-label">TryHackMe Certifications</span>
+            <span class="highlight-sub">Security Engineer &amp; DevSecOps</span>
+          </div>
+          <div class="highlight-card glass">
+            <span class="highlight-value">6</span>
+            <span class="highlight-label">Featured Projects</span>
+            <span class="highlight-sub">Security Labs, AI &amp; Development</span>
+          </div>
+          <div class="highlight-card glass">
+            <span class="highlight-value">2028</span>
+            <span class="highlight-label">B.Tech Graduation</span>
+            <span class="highlight-sub">NMIMS MPSTME, Shirpur</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">01 // Profile</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-desc">Bridging practical penetration testing with defensive engineering, monitoring, and security research.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left Column: Professional Profile Image Slot -->
+          <aside class="glass about-photo-card reveal" aria-label="Jay Kulkarni profile card">
+            <div class="about-photo-frame">
+              <span class="corner-bracket cb-tl" aria-hidden="true"></span>
+              <span class="corner-bracket cb-tr" aria-hidden="true"></span>
+              <span class="corner-bracket cb-bl" aria-hidden="true"></span>
+              <span class="corner-bracket cb-br" aria-hidden="true"></span>
+              <!-- Drop your headshot as profile.jpg and replace .about-avatar-placeholder with <img class="about-photo-img" src="profile.jpg" alt="Jay Kulkarni — Cybersecurity Engineer"> -->
+              <div class="about-avatar-placeholder" role="img" aria-label="Profile image placeholder for Jay Kulkarni">
+                <div class="about-avatar-ring" aria-hidden="true">
+                  <span class="about-avatar-initials">JK</span>
+                </div>
+                <span class="about-avatar-tag">profile.jpg ready</span>
+              </div>
+            </div>
+            <div class="about-photo-meta">
+              <h3 class="about-photo-name">Jay Kulkarni</h3>
+              <p class="about-photo-role">Cybersecurity Engineer &bull; Ethical Hacker</p>
+              <div class="about-photo-facts">
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                  B.Tech Computer Engineering &bull; 2028
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  NMIMS MPSTME, Shirpur
+                </span>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Right Column: Introduction, Background, Interests & Technical Focus -->
+          <article class="glass about-content-card reveal">
+            <span class="mini-label">Who I Am</span>
+            <h3 class="about-heading">
+              Jay Kulkarni &mdash; Computer Engineering Student Specialising in <span class="accent">Cybersecurity</span>
+            </h3>
+
+            <p class="body-text">
+              I am <strong>Jay Kulkarni</strong>, a final-year B.Tech Computer Engineering student at
+              <strong>NMIMS MPSTME, Shirpur</strong> (expected graduation: 2028) specialising in
+              cybersecurity. Through <strong>two remote cybersecurity internships</strong> at
+              INLIGHNX Global and Elevate Labs, I have built practical penetration testing experience
+              alongside structured learning in the <strong>TryHackMe Security Engineer</strong> and
+              <strong>DevSecOps</strong> learning paths.
+            </p>
+
+            <p class="body-text">
+              My hands-on work spans <strong>vulnerability assessment</strong>,
+              <strong>network monitoring</strong>, <strong>web application security</strong>,
+              <strong>incident response</strong>, and <strong>security research</strong>. From
+              controlled SQL and HTML injection labs to documenting findings and remediation steps,
+              I focus on understanding how attacks work so systems can be defended responsibly.
+            </p>
+
+            <div class="about-subgrid">
+              <div class="about-block">
+                <h4 class="about-subheading">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                  Career Interests
+                </h4>
+                <div class="focus-pills compact-pills">
+                  <span>Penetration Testing</span>
+                  <span>Defensive Security</span>
+                  <span>Digital Forensics</span>
+                  <span>AI-Assisted Threat Detection</span>
+                </div>
+              </div>
+
+              <div class="about-block">
+                <h4 class="about-subheading">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  Technical Focus
+                </h4>
+                <div class="focus-pills focus-pills-green compact-pills">
+                  <span>Vulnerability Assessment</span>
+                  <span>Network Monitoring</span>
+                  <span>Web Application Security</span>
+                  <span>Incident Response</span>
+                  <span>Security Research</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Four Professional Highlight Cards -->
+        <div class="about-highlights">
+          <article class="glass about-highlight-card reveal">
+            <span class="icon-badge icon-green" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+            </span>
+            <h3 class="about-hl-title">Two Cybersecurity Internships</h3>
+            <p class="body-text-sm">Remote internships at INLIGHNX Global and Elevate Labs in ethical hacking, penetration testing, and network monitoring.</p>
+          </article>
+
+          <article class="glass about-highlight-card reveal">
+            <span class="icon-badge icon-cyan" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+            </span>
+            <h3 class="about-hl-title">Security Engineering &ndash; TryHackMe</h3>
+            <p class="body-text-sm">Completed the TryHackMe Security Engineer learning path (November 2026 &bull; 65-hour path).</p>
+          </article>
+
+          <article class="glass about-highlight-card reveal">
+            <span class="icon-badge icon-green" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+            </span>
+            <h3 class="about-hl-title">DevSecOps &ndash; TryHackMe</h3>
+            <p class="body-text-sm">Completed the TryHackMe DevSecOps learning path (September 2026).</p>
+          </article>
+
+          <article class="glass about-highlight-card reveal">
+            <span class="icon-badge icon-cyan" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </span>
+            <h3 class="about-hl-title">Multiple Hands-on Security Projects</h3>
+            <p class="body-text-sm">Secure Community Network Environment, AI-Based Honeypot, SQL/HTML injection labs, and Java Password Manager.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">02 // Career</span>
+          <h2 class="section-title">Professional Experience</h2>
+          <p class="section-desc">Hands-on remote internships in ethical hacking, penetration testing, and security monitoring.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="glass card-pad timeline-card">
+              <div class="exp-top">
+                <div>
+                  <span class="exp-date">July 2025 &ndash; December 2025 &bull; Remote</span>
+                  <h3 class="exp-role">Ethical Hacking Intern</h3>
+                  <p class="exp-company">INLIGHNX Global</p>
+                </div>
+                <span class="tag-pill tag-cyan">6-Month Program</span>
+              </div>
+              <ul class="clean-list">
+                <li>Selected for a six-month internship program.</li>
+                <li>Performed security assessments.</li>
+                <li>Documented findings in reports.</li>
+                <li>Developed practical skills in network security and security research.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="glass card-pad timeline-card">
+              <div class="exp-top">
+                <div>
+                  <span class="exp-date">September 2025 &ndash; October 2025 &bull; Remote</span>
+                  <h3 class="exp-role">Cyber Security Intern</h3>
+                  <p class="exp-company">Elevate Labs</p>
+                </div>
+                <div class="badge-group">
+                  <span class="tag-pill tag-green">Completion Certificate</span>
+                  <span class="tag-pill tag-amber">Letter of Recommendation</span>
+                </div>
+              </div>
+              <ul class="clean-list">
+                <li>Worked with the cybersecurity team on penetration testing and network monitoring.</li>
+                <li>Conducted vulnerability assessments and basic exploitation workflows.</li>
+                <li>Assisted with incident response.</li>
+                <li>Earned completion certificate and Letter of Recommendation.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">03 // Work</span>
+          <h2 class="section-title">Featured Projects &amp; Labs</h2>
+          <p class="section-desc">Security engineering projects, controlled vulnerability labs, and software builds.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" type="button" role="tab" aria-selected="true" data-filter="all">All <span class="count">6</span></button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="security">Security <span class="count">2</span></button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="labs">Labs &amp; Research <span class="count">2</span></button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="development">Development <span class="count">2</span></button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="glass project-card reveal" data-category="security">
+            <div class="project-top">
+              <span class="tag-pill tag-amber">Ongoing</span>
+              <span class="project-cat">Network Security</span>
+            </div>
+            <h3 class="project-title">Secure Community Network Environment</h3>
+            <p class="body-text-sm">
+              Developing a secured network environment to help protect local networks and their users
+              from online threats.
+            </p>
+            <div class="project-tags">
+              <span>Network Defense</span>
+              <span>Local Networks</span>
+              <span>Threat Protection</span>
+            </div>
+          </article>
+
+          <article class="glass project-card reveal" data-category="security">
+            <div class="project-top">
+              <span class="tag-pill tag-cyan">AI &amp; Defense</span>
+              <span class="project-cat">Deception</span>
+            </div>
+            <h3 class="project-title">AI-Based Honeypot (Honeytrap)</h3>
+            <p class="body-text-sm">
+              Built a decoy system that uses AI to help detect and study attacker activity.
+            </p>
+            <div class="project-tags">
+              <span>Honeypot</span>
+              <span>AI Detection</span>
+              <span>Attacker Analysis</span>
+            </div>
+          </article>
+
+          <article class="glass project-card reveal" data-category="labs">
+            <div class="project-top">
+              <span class="tag-pill tag-green">2025</span>
+              <span class="project-cat">Web Security Lab</span>
+            </div>
+            <h3 class="project-title">SQL Injection Lab</h3>
+            <ul class="clean-list compact">
+              <li>Performed SQL injection in intentionally vulnerable environments.</li>
+              <li>Practised enumeration and payload crafting.</li>
+              <li>Simulated data extraction.</li>
+              <li>Fixed vulnerable code using prepared statements.</li>
+            </ul>
+            <div class="project-tags">
+              <span>SQLi</span>
+              <span>Enumeration</span>
+              <span>Prepared Statements</span>
+            </div>
+          </article>
+
+          <article class="glass project-card reveal" data-category="labs">
+            <div class="project-top">
+              <span class="tag-pill tag-green">2025</span>
+              <span class="project-cat">Security Research</span>
+            </div>
+            <h3 class="project-title">HTML Injection Research</h3>
+            <ul class="clean-list compact">
+              <li>Explored HTML injection in test environments.</li>
+              <li>Demonstrated UI manipulation payloads.</li>
+              <li>Documented sanitization and validation defences.</li>
+            </ul>
+            <div class="project-tags">
+              <span>HTML Injection</span>
+              <span>Sanitization</span>
+              <span>Input Validation</span>
+            </div>
+          </article>
+
+          <article class="glass project-card reveal" data-category="development">
+            <div class="project-top">
+              <span class="tag-pill">2024</span>
+              <span class="project-cat">Java Application</span>
+            </div>
+            <h3 class="project-title">Password Manager (Java)</h3>
+            <ul class="clean-list compact">
+              <li>Built a password management interface.</li>
+              <li>Implemented password strength validation.</li>
+              <li>Implemented secure password generation.</li>
+            </ul>
+            <div class="project-tags">
+              <span>Java</span>
+              <span>Strength Validation</span>
+              <span>Password Generator</span>
+            </div>
+          </article>
+
+          <article class="glass project-card reveal" data-category="development">
+            <div class="project-top">
+              <span class="tag-pill">2024</span>
+              <span class="project-cat">Frontend Build</span>
+            </div>
+            <h3 class="project-title">Web Development</h3>
+            <ul class="clean-list compact">
+              <li>Developed Mingle hotel and food booking interface using HTML, CSS and JavaScript.</li>
+              <li>Built a responsive personal portfolio with animations and project showcases.</li>
+            </ul>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">04 // Arsenal</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-desc">Core cybersecurity domains, industry tools, programming languages, and networking foundations.</p>
+        </div>
+
+        <div class="skill-search-wrap reveal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="skillSearch" type="search" placeholder="Filter skills &amp; tools (e.g. Nmap, Python, Burp Suite, Linux)..." aria-label="Filter skills and tools">
+          <button id="skillClear" class="skill-clear" type="button" hidden>Clear</button>
+        </div>
+        <p class="skill-status" id="skillStatus" aria-live="polite"></p>
+
+        <div class="skills-grid" id="skillsGrid">
+          <article class="glass skill-card reveal">
+            <div class="skill-card-head">
+              <span class="icon-badge icon-green" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </span>
+              <h3>Cybersecurity</h3>
+            </div>
+            <div class="chips">
+              <span class="chip">Penetration Testing</span>
+              <span class="chip">Vulnerability Assessment</span>
+              <span class="chip">Web Application Security</span>
+              <span class="chip">Network Security</span>
+              <span class="chip">Digital Forensics</span>
+              <span class="chip">Incident Analysis</span>
+            </div>
+          </article>
+
+          <article class="glass skill-card reveal">
+            <div class="skill-card-head">
+              <span class="icon-badge icon-cyan" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </span>
+              <h3>Security Tools</h3>
+            </div>
+            <div class="chips">
+              <span class="chip">Kali Linux</span>
+              <span class="chip">Nmap</span>
+              <span class="chip">Wireshark</span>
+              <span class="chip">Metasploit</span>
+              <span class="chip">Burp Suite</span>
+              <span class="chip">FTK</span>
+              <span class="chip">Cellebrite</span>
+            </div>
+          </article>
+
+          <article class="glass skill-card reveal">
+            <div class="skill-card-head">
+              <span class="icon-badge icon-green" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              <h3>Programming</h3>
+            </div>
+            <div class="chips">
+              <span class="chip">Python</span>
+              <span class="chip">Java</span>
+              <span class="chip">C/C++</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">SQL</span>
+              <span class="chip">Bash</span>
+              <span class="chip">HTML/CSS</span>
+              <span class="chip">Node.js</span>
+            </div>
+          </article>
+
+          <article class="glass skill-card reveal">
+            <div class="skill-card-head">
+              <span class="icon-badge icon-cyan" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+              </span>
+              <h3>DevSecOps</h3>
+            </div>
+            <div class="chips">
+              <span class="chip">Linux</span>
+              <span class="chip">Cloud Security</span>
+            </div>
+          </article>
+
+          <article class="glass skill-card skill-card-wide reveal">
+            <div class="skill-card-head">
+              <span class="icon-badge icon-green" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="16" y="2" width="6" height="6" rx="1"/><path d="M5 8v3a2 2 0 0 0 2 2h10a2 2 0 0 1 2 2v1"/><line x1="19" y1="8" x2="19" y2="16"/></svg>
+              </span>
+              <h3>Networking</h3>
+            </div>
+            <div class="chips">
+              <span class="chip">TCP/IP</span>
+              <span class="chip">OSI Model</span>
+              <span class="chip">Routing and Switching</span>
+              <span class="chip">Packet Analysis</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">05 // Credentials</span>
+          <h2 class="section-title">Certifications</h2>
+          <p class="section-desc">Structured hands-on learning paths completed on TryHackMe.</p>
+        </div>
+
+        <div class="certs-grid">
+          <article class="glass cert-card reveal">
+            <div class="cert-badge-row">
+              <span class="icon-badge icon-green" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+              </span>
+              <span class="tag-pill tag-green">November 2026</span>
+            </div>
+            <h3 class="cert-title">Security Engineer</h3>
+            <p class="cert-issuer">TryHackMe</p>
+            <p class="body-text-sm">Completed the 65-hour Security Engineer learning path.</p>
+          </article>
+
+          <article class="glass cert-card reveal">
+            <div class="cert-badge-row">
+              <span class="icon-badge icon-cyan" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+              </span>
+              <span class="tag-pill tag-cyan">September 2026</span>
+            </div>
+            <h3 class="cert-title">DevSecOps</h3>
+            <p class="cert-issuer">TryHackMe</p>
+            <p class="body-text-sm">Completed the DevSecOps certification path on TryHackMe.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section id="activities" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">06 // Community</span>
+          <h2 class="section-title">Activities &amp; Engagement</h2>
+          <p class="section-desc">Competitions, workshops, and peer mentorship in cybersecurity and developer tooling.</p>
+        </div>
+
+        <div class="activities-grid">
+          <article class="glass activity-card reveal">
+            <span class="tag-pill tag-green">2024</span>
+            <h3>Cybersecurity Mini-CTF Participant</h3>
+            <p class="body-text-sm">Participated in cybersecurity Mini-CTF challenges in 2024.</p>
+          </article>
+
+          <article class="glass activity-card reveal">
+            <span class="tag-pill tag-cyan">Events</span>
+            <h3>Workshops &amp; Hackathons</h3>
+            <p class="body-text-sm">Participated in cybersecurity awareness workshops and hackathons.</p>
+          </article>
+
+          <article class="glass activity-card reveal">
+            <span class="tag-pill tag-amber">Mentorship</span>
+            <h3>Peer Support &amp; Guidance</h3>
+            <p class="body-text-sm">Helped juniors with GitHub setup and cybersecurity basics.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">07 // Connect</span>
+          <h2 class="section-title">Let&rsquo;s Connect</h2>
+          <p class="section-desc">
+            Open to cybersecurity engineering, penetration testing, security research, and defensive security opportunities.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-grid">
+            <div class="glass contact-card reveal">
+              <div class="contact-card-main">
+                <span class="icon-badge icon-green" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </span>
+                <div>
+                  <span class="mini-label">Email</span>
+                  <a class="contact-value" href="mailto:kulkarnijay114@gmail.com">kulkarnijay114@gmail.com</a>
+                </div>
+              </div>
+              <button class="copy-btn" type="button" data-copy="kulkarnijay114@gmail.com" aria-label="Copy email address">Copy</button>
+            </div>
+
+            <div class="glass contact-card reveal">
+              <div class="contact-card-main">
+                <span class="icon-badge icon-cyan" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <div>
+                  <span class="mini-label">Phone</span>
+                  <a class="contact-value" href="tel:+918888416356">+91 88884 16356</a>
+                </div>
+              </div>
+              <button class="copy-btn" type="button" data-copy="+91 88884 16356" aria-label="Copy phone number">Copy</button>
+            </div>
+
+            <div class="glass contact-card reveal">
+              <div class="contact-card-main">
+                <span class="icon-badge icon-green" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.13-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                </span>
+                <div>
+                  <span class="mini-label">GitHub</span>
+                  <a class="contact-value" href="https://github.com/kulkarnijay114-del" target="_blank" rel="noopener noreferrer">github.com/kulkarnijay114-del</a>
+                </div>
+              </div>
+              <a class="copy-btn" href="https://github.com/kulkarnijay114-del" target="_blank" rel="noopener noreferrer">Visit</a>
+            </div>
+
+            <div class="glass contact-card reveal">
+              <div class="contact-card-main">
+                <span class="icon-badge icon-cyan" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+                </span>
+                <div>
+                  <span class="mini-label">LinkedIn</span>
+                  <a class="contact-value" href="https://www.linkedin.com/in/jay-kulkarni" target="_blank" rel="noopener noreferrer">jay-kulkarni</a>
+                </div>
+              </div>
+              <a class="copy-btn" href="https://www.linkedin.com/in/jay-kulkarni" target="_blank" rel="noopener noreferrer">Visit</a>
+            </div>
+          </div>
+
+          <div class="glass contact-banner reveal">
+            <div>
+              <span class="mini-label">Location</span>
+              <h3>Dhule, Maharashtra, India</h3>
+              <p class="body-text-sm">B.Tech Computer Engineering &bull; NMIMS MPSTME, Shirpur (2028)</p>
+            </div>
+            <div class="contact-banner-actions">
+              <a class="btn btn-primary" href="mailto:kulkarnijay114@gmail.com">Send Email</a>
+              <button class="btn btn-secondary" type="button" data-copy="Jay Kulkarni | kulkarnijay114@gmail.com | +91 88884 16356 | https://github.com/kulkarnijay114-del | LinkedIn: jay-kulkarni">Copy Details</button>
+            </div>
+          </div>
+
+          <!-- Client-Side Validated & Sanitised Contact Form (static site: drafts mailto or copies formatted message) -->
+          <div class="glass contact-form-card reveal">
+            <div class="form-head">
+              <span class="mini-label">Direct Message</span>
+              <h3>Send a Message</h3>
+              <p class="body-text-sm">
+                Messages are validated and sanitised locally in your browser. Submitting prepares a pre-filled email draft (no third-party server stores your data).
+              </p>
+            </div>
+
+            <form id="contactForm" class="contact-form" novalidate autocomplete="on">
+              <div class="hp-field" aria-hidden="true">
+                <label for="cfWebsite">Website</label>
+                <input id="cfWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="cfName">Your Name <span class="req" aria-hidden="true">*</span></label>
+                  <input id="cfName" name="name" type="text" required minlength="2" maxlength="80" placeholder="Jane Doe" autocomplete="name" aria-describedby="errName">
+                  <span class="field-error" id="errName" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="cfEmail">Email Address <span class="req" aria-hidden="true">*</span></label>
+                  <input id="cfEmail" name="email" type="email" required maxlength="120" placeholder="you@example.com" autocomplete="email" aria-describedby="errEmail">
+                  <span class="field-error" id="errEmail" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="cfSubject">Subject</label>
+                <input id="cfSubject" name="subject" type="text" maxlength="100" placeholder="Cybersecurity opportunity / collaboration" aria-describedby="errSubject">
+                <span class="field-error" id="errSubject" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <div class="label-row">
+                  <label for="cfMessage">Message <span class="req" aria-hidden="true">*</span></label>
+                  <span class="char-count" id="charCount">0 / 1500</span>
+                </div>
+                <textarea id="cfMessage" name="message" rows="5" required minlength="10" maxlength="1500" placeholder="Share details about the role, project, or inquiry..." aria-describedby="errMessage"></textarea>
+                <span class="field-error" id="errMessage" role="alert"></span>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">Prepare Email Draft</button>
+                <button class="btn btn-secondary" type="reset" id="cfReset">Clear</button>
+              </div>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-glyph" aria-hidden="true">&gt;_</span>
+        <span>Jay Kulkarni</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 Jay Kulkarni &bull; Cybersecurity Engineer &bull; Ethical Hacker &bull; Penetration Tester</p>
+      <div class="footer-links">
+        <a href="https://github.com/kulkarnijay114-del" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/jay-kulkarni" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:kulkarnijay114@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
